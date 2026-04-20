@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Staff</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f1226;
+    color: white;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 60px;
+}
+
+/* CARD */
+.card {
+    width: 300px;
+    margin: 50px auto;
+    background: #2a2d3f;
+    border-radius: 20px;
+    text-align: center;
+    padding: 30px;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* AVATAR */
+.avatar {
+    width: 100px;
+    border-radius: 10px;
+}
+
+/* NAME */
+.name {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* ROLE */
+.role {
+    color: #00c3ff;
+    margin-top: 5px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="title">Owner</h1>
+
+<div class="card">
+    <!-- Avatar Minecraft Steve -->
+    <img class="avatar" src="https://minotar.net/avatar/Steve/100" alt="Steve">
+
+    <!-- NAMA (BISA DIUBAH) -->
+    <div class="name" id="nama">TakaKun</div>
+
+    <!-- ROLE (BISA DIUBAH) -->
+    <div class="role" id="role">LEAD ADMINISTRATOR</div>
+</div>
+
+<script>
+/* EDIT DISINI BIAR MUDAH */
+document.getElementById("nama").innerText = "TakaKun";
+document.getElementById("role").innerText = "LEAD ADMINISTRATOR";
+
+/* contoh ubah:
+document.getElementById("nama").innerText = "NamaKamu";
+document.getElementById("role").innerText = "OWNER";
+*/
+</script>
+
+</body>
+</html>
